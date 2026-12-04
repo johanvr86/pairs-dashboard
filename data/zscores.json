@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:57 UTC",
+  "updated": "2026-12-04 14:19 UTC",
   "entry_z": 2.0,
   "lookback": 60,
   "pairs": {
@@ -9,13 +9,13 @@
       "ticker_b": "CL=F",
       "theme": "Oil pairs",
       "category": "bot",
-      "cur_z": -0.007,
+      "cur_z": -0.826,
       "prev_z": 0.064,
-      "cur_ratio": 1.1,
-      "mean_ratio": 1.1003,
+      "cur_ratio": 1.0708,
+      "mean_ratio": 1.0998,
       "signal": "normal",
-      "pct_to_entry": 0.4,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "pct_to_entry": 41.3,
+      "last_updated": "2026-12-04 14:18 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -157,7 +157,7 @@
           -0.025,
           -0.077,
           0.064,
-          -0.007
+          -0.826
         ],
         "ratios": [
           1.0709,
@@ -228,7 +228,7 @@
           1.097,
           1.0959,
           1.1017,
-          1.1
+          1.0708
         ],
         "prices_a": [
           89.31,
@@ -299,7 +299,7 @@
           94.79,
           95.33,
           92.94,
-          91.63
+          88.05
         ],
         "prices_b": [
           83.4,
@@ -370,7 +370,7 @@
           86.41,
           86.99,
           84.36,
-          83.3
+          82.23
         ],
         "timestamps": [
           "close",
@@ -441,7 +441,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:18 UTC"
         ]
       }
     },
@@ -451,13 +451,13 @@
       "ticker_b": "GC=F",
       "theme": "AI bubble",
       "category": "bot",
-      "cur_z": 0.748,
+      "cur_z": 0.334,
       "prev_z": 0.607,
-      "cur_ratio": 7.3787,
-      "mean_ratio": 7.1819,
+      "cur_ratio": 7.2677,
+      "mean_ratio": 7.1801,
       "signal": "normal",
-      "pct_to_entry": 37.4,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "pct_to_entry": 16.7,
+      "last_updated": "2026-12-04 14:18 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -599,7 +599,7 @@
           1.592,
           1.047,
           0.607,
-          0.748
+          0.334
         ],
         "ratios": [
           6.5105,
@@ -670,7 +670,7 @@
           7.598,
           7.4507,
           7.3342,
-          7.3787
+          7.2677
         ],
         "prices_a": [
           29491.75,
@@ -741,7 +741,7 @@
           27563.25,
           27415.0,
           27656.5,
-          27049.5
+          27203.0
         ],
         "prices_b": [
           4529.8999,
@@ -812,7 +812,7 @@
           3627.7,
           3679.5,
           3770.8999,
-          3665.8999
+          3743.0
         ],
         "timestamps": [
           "close",
@@ -883,7 +883,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:18 UTC"
         ]
       }
     },
@@ -899,7 +899,7 @@
       "mean_ratio": 1.5877,
       "signal": "normal",
       "pct_to_entry": 16.3,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "last_updated": "2026-12-04 14:18 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -1329,13 +1329,13 @@
       "ticker_b": "",
       "theme": "MACD momentum",
       "category": "bot",
-      "cur_z": -1.431,
+      "cur_z": -1.188,
       "prev_z": -1.168,
-      "cur_ratio": 43.515,
-      "mean_ratio": 54.503,
+      "cur_ratio": 45.47,
+      "mean_ratio": 54.5356,
       "signal": "normal",
-      "pct_to_entry": 71.5,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "pct_to_entry": 59.4,
+      "last_updated": "2026-12-04 14:18 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -1477,7 +1477,7 @@
           -1.655,
           -1.42,
           -1.168,
-          -1.431
+          -1.188
         ],
         "ratios": [
           66.995,
@@ -1548,7 +1548,7 @@
           42.798,
           44.237,
           45.926,
-          43.515
+          45.47
         ],
         "prices_a": [
           66.995,
@@ -1619,7 +1619,7 @@
           42.798,
           44.237,
           45.926,
-          43.515
+          45.47
         ],
         "prices_b": [],
         "timestamps": [
@@ -1691,7 +1691,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:18 UTC"
         ]
       }
     },
@@ -1701,13 +1701,13 @@
       "ticker_b": "ZS=F",
       "theme": "Ukraine",
       "category": "watch",
-      "cur_z": -1.127,
+      "cur_z": -1.025,
       "prev_z": -1.92,
-      "cur_ratio": 0.4694,
+      "cur_ratio": 0.4728,
       "mean_ratio": 0.5058,
       "signal": "normal",
-      "pct_to_entry": 56.4,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "pct_to_entry": 51.2,
+      "last_updated": "2026-12-04 14:18 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -1849,7 +1849,7 @@
           -2.131,
           -2.061,
           -1.92,
-          -1.127
+          -1.025
         ],
         "ratios": [
           0.601,
@@ -1920,7 +1920,7 @@
           0.4441,
           0.4434,
           0.4449,
-          0.4694
+          0.4728
         ],
         "prices_a": [
           767.0,
@@ -1991,7 +1991,7 @@
           564.5,
           564.5,
           561.5,
-          589.0
+          593.75
         ],
         "prices_b": [
           1276.25,
@@ -2062,7 +2062,7 @@
           1271.0,
           1273.25,
           1262.0,
-          1254.75
+          1255.75
         ],
         "timestamps": [
           "close",
@@ -2133,7 +2133,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:18 UTC"
         ]
       }
     },
@@ -2149,7 +2149,7 @@
       "mean_ratio": 0.3953,
       "signal": "normal",
       "pct_to_entry": 11.4,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "last_updated": "2026-12-04 14:18 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -2585,7 +2585,7 @@
       "mean_ratio": 50.8104,
       "signal": "normal",
       "pct_to_entry": 51.1,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -3021,7 +3021,7 @@
       "mean_ratio": 3.334,
       "signal": "normal",
       "pct_to_entry": 60.7,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -3457,7 +3457,7 @@
       "mean_ratio": 1.3217,
       "signal": "normal",
       "pct_to_entry": 8.2,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -3887,13 +3887,13 @@
       "ticker_b": "GC=F",
       "theme": "Growth signal",
       "category": "watch",
-      "cur_z": -0.813,
+      "cur_z": -1.214,
       "prev_z": -1.345,
       "cur_ratio": 0.0015,
       "mean_ratio": 0.0016,
       "signal": "normal",
-      "pct_to_entry": 40.6,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "pct_to_entry": 60.7,
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -4035,7 +4035,7 @@
           -0.792,
           -0.756,
           -1.345,
-          -0.813
+          -1.214
         ],
         "ratios": [
           0.0014,
@@ -4177,7 +4177,7 @@
           5.504,
           5.589,
           5.618,
-          5.561
+          5.605
         ],
         "prices_b": [
           4529.8999,
@@ -4248,7 +4248,7 @@
           3627.7,
           3679.5,
           3770.8999,
-          3666.0
+          3742.8999
         ],
         "timestamps": [
           "close",
@@ -4319,7 +4319,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:19 UTC"
         ]
       }
     },
@@ -4335,7 +4335,7 @@
       "mean_ratio": 0.0248,
       "signal": "normal",
       "pct_to_entry": 37.6,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -4765,13 +4765,13 @@
       "ticker_b": "GC=F",
       "theme": "Dollar confidence",
       "category": "watch",
-      "cur_z": 1.717,
+      "cur_z": 1.391,
       "prev_z": 1.348,
-      "cur_ratio": 0.0287,
+      "cur_ratio": 0.028,
       "mean_ratio": 0.0254,
-      "signal": "watch",
-      "pct_to_entry": 85.9,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "signal": "normal",
+      "pct_to_entry": 69.5,
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -4913,7 +4913,7 @@
           1.984,
           1.721,
           1.348,
-          1.717
+          1.391
         ],
         "ratios": [
           0.022,
@@ -4984,7 +4984,7 @@
           0.0289,
           0.0285,
           0.0279,
-          0.0287
+          0.028
         ],
         "prices_a": [
           99.7,
@@ -5055,7 +5055,7 @@
           104.72,
           104.84,
           105.04,
-          105.167
+          104.883
         ],
         "prices_b": [
           4529.8999,
@@ -5126,7 +5126,7 @@
           3627.7,
           3679.5,
           3770.8999,
-          3666.0
+          3742.5
         ],
         "timestamps": [
           "close",
@@ -5197,7 +5197,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:19 UTC"
         ]
       }
     },
@@ -5207,13 +5207,13 @@
       "ticker_b": "ZC=F",
       "theme": "Ukraine grains",
       "category": "watch",
-      "cur_z": -1.834,
+      "cur_z": -1.701,
       "prev_z": -2.607,
-      "cur_ratio": 1.2742,
-      "mean_ratio": 1.3437,
+      "cur_ratio": 1.2796,
+      "mean_ratio": 1.3438,
       "signal": "watch",
-      "pct_to_entry": 91.7,
-      "last_updated": "2026-12-04 08:57 UTC",
+      "pct_to_entry": 85.0,
+      "last_updated": "2026-12-04 14:19 UTC",
       "history": {
         "dates": [
           "2026-08-28",
@@ -5355,7 +5355,7 @@
           -2.414,
           -2.532,
           -2.607,
-          -1.834
+          -1.701
         ],
         "ratios": [
           1.498,
@@ -5426,7 +5426,7 @@
           1.2657,
           1.2572,
           1.2478,
-          1.2742
+          1.2796
         ],
         "prices_a": [
           767.0,
@@ -5497,7 +5497,7 @@
           564.5,
           564.5,
           561.5,
-          589.0
+          593.75
         ],
         "prices_b": [
           512.0,
@@ -5568,7 +5568,7 @@
           446.0,
           449.0,
           450.0,
-          462.25
+          464.0
         ],
         "timestamps": [
           "close",
@@ -5639,7 +5639,7 @@
           "close",
           "close",
           "close",
-          "08:57 UTC"
+          "14:19 UTC"
         ]
       }
     }
