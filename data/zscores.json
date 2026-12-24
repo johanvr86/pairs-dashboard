@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 19:42 UTC",
+  "updated": "2026-12-24 23:48 UTC",
   "entry_z": 2.0,
   "lookback": 60,
   "pairs": {
@@ -15,7 +15,7 @@
       "mean_ratio": 1.1053,
       "signal": "normal",
       "pct_to_entry": 32.4,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -441,7 +441,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -457,7 +457,7 @@
       "mean_ratio": 7.2514,
       "signal": "watch",
       "pct_to_entry": 99.9,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -883,7 +883,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -899,7 +899,7 @@
       "mean_ratio": 1.751,
       "signal": "watch",
       "pct_to_entry": 95.0,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -1325,7 +1325,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -1341,7 +1341,7 @@
       "mean_ratio": 49.6726,
       "signal": "normal",
       "pct_to_entry": 51.5,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -1697,7 +1697,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -1713,7 +1713,7 @@
       "mean_ratio": 0.4798,
       "signal": "normal",
       "pct_to_entry": 66.8,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -2139,7 +2139,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -2155,7 +2155,7 @@
       "mean_ratio": 0.3936,
       "signal": "normal",
       "pct_to_entry": 48.6,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -2581,7 +2581,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -2597,7 +2597,7 @@
       "mean_ratio": 49.0162,
       "signal": "normal",
       "pct_to_entry": 47.9,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -2897,7 +2897,7 @@
           76.5367,
           76.1712,
           76.3392,
-          76.2108,
+          76.2107,
           76.922,
           77.0306,
           77.0998,
@@ -3023,7 +3023,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -3039,7 +3039,7 @@
       "mean_ratio": 3.1996,
       "signal": "normal",
       "pct_to_entry": 44.6,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -3465,7 +3465,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -3481,7 +3481,7 @@
       "mean_ratio": 1.3208,
       "signal": "normal",
       "pct_to_entry": 29.6,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -3907,7 +3907,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -3923,7 +3923,7 @@
       "mean_ratio": 0.0015,
       "signal": "normal",
       "pct_to_entry": 22.8,
-      "last_updated": "2026-12-24 19:41 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -4349,7 +4349,7 @@
           "close",
           "close",
           "close",
-          "19:41 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -4365,7 +4365,7 @@
       "mean_ratio": 0.0241,
       "signal": "active",
       "pct_to_entry": 111.2,
-      "last_updated": "2026-12-24 19:42 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -4791,7 +4791,7 @@
           "close",
           "close",
           "close",
-          "19:42 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -4807,7 +4807,7 @@
       "mean_ratio": 0.0266,
       "signal": "normal",
       "pct_to_entry": 66.8,
-      "last_updated": "2026-12-24 19:42 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -5233,7 +5233,7 @@
           "close",
           "close",
           "close",
-          "19:42 UTC"
+          "23:48 UTC"
         ]
       }
     },
@@ -5249,7 +5249,7 @@
       "mean_ratio": 1.3194,
       "signal": "watch",
       "pct_to_entry": 77.0,
-      "last_updated": "2026-12-24 19:42 UTC",
+      "last_updated": "2026-12-24 23:48 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -5675,7 +5675,7 @@
           "close",
           "close",
           "close",
-          "19:42 UTC"
+          "23:48 UTC"
         ]
       }
     }
