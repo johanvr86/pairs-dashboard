@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 19:29 UTC",
+  "updated": "2026-12-25 23:29 UTC",
   "entry_z": 2.0,
   "lookback": 60,
   "pairs": {
@@ -15,7 +15,7 @@
       "mean_ratio": 1.1059,
       "signal": "normal",
       "pct_to_entry": 34.2,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -457,7 +457,7 @@
       "mean_ratio": 7.2514,
       "signal": "watch",
       "pct_to_entry": 99.9,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -899,7 +899,7 @@
       "mean_ratio": 1.751,
       "signal": "watch",
       "pct_to_entry": 95.0,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -1341,7 +1341,7 @@
       "mean_ratio": 49.6671,
       "signal": "normal",
       "pct_to_entry": 53.9,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -1713,7 +1713,7 @@
       "mean_ratio": 0.4798,
       "signal": "normal",
       "pct_to_entry": 67.9,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -2155,7 +2155,7 @@
       "mean_ratio": 0.3936,
       "signal": "normal",
       "pct_to_entry": 48.6,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -2597,7 +2597,7 @@
       "mean_ratio": 49.0162,
       "signal": "normal",
       "pct_to_entry": 47.9,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -3039,7 +3039,7 @@
       "mean_ratio": 3.2124,
       "signal": "normal",
       "pct_to_entry": 46.2,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -3481,7 +3481,7 @@
       "mean_ratio": 1.3208,
       "signal": "normal",
       "pct_to_entry": 29.6,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -3923,7 +3923,7 @@
       "mean_ratio": 0.0015,
       "signal": "normal",
       "pct_to_entry": 35.6,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -4365,7 +4365,7 @@
       "mean_ratio": 0.0241,
       "signal": "active",
       "pct_to_entry": 111.1,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -4807,7 +4807,7 @@
       "mean_ratio": 0.0266,
       "signal": "normal",
       "pct_to_entry": 66.8,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
@@ -5249,7 +5249,7 @@
       "mean_ratio": 1.3194,
       "signal": "watch",
       "pct_to_entry": 77.0,
-      "last_updated": "2026-12-25 19:29 UTC",
+      "last_updated": "2026-12-25 23:29 UTC",
       "history": {
         "dates": [
           "2026-09-18",
